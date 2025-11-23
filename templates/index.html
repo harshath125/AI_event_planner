@@ -1,0 +1,87 @@
+ {% extends "base.html" %}
+
+{% block content %}
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <!-- Hero Section -->
+    <div class="text-center mb-16">
+        <h1 class="text-5xl font-bold text-white mb-6">
+            AI-Powered Event Planning
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400">
+                Made Simple
+            </span>
+        </h1>
+        <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
+            Intelligent task allocation, budget planning, and team management for college events, 
+            coding clubs, and campus activities.
+        </p>
+        <div class="space-x-4">
+            <a href="/create-event" class="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white px-8 py-3 rounded-lg text-lg font-semibold transition-all transform hover:scale-105">
+                <i class="fas fa-rocket mr-2"></i>Start Planning
+            </a>
+            <a href="/dashboard" class="bg-white/10 hover:bg-white/20 text-white px-8 py-3 rounded-lg text-lg font-semibold transition-all border border-white/20">
+                <i class="fas fa-chart-line mr-2"></i>View Dashboard
+            </a>
+        </div>
+    </div>
+
+    <!-- Features Grid -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+        <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-white/20 hover:bg-white/20 transition-all">
+            <div class="text-purple-400 text-3xl mb-4">
+                <i class="fas fa-brain"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-3">AI Task Generation</h3>
+            <p class="text-gray-300">Automatically generate comprehensive task lists based on event type, size, and duration.</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-white/20 hover:bg-white/20 transition-all">
+            <div class="text-blue-400 text-3xl mb-4">
+                <i class="fas fa-users"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-3">Smart Allocation</h3>
+            <p class="text-gray-300">Intelligent task assignment based on member skills, availability, and workload balance.</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-white/20 hover:bg-white/20 transition-all">
+            <div class="text-green-400 text-3xl mb-4">
+                <i class="fas fa-dollar-sign"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-3">Budget Planning</h3>
+            <p class="text-gray-300">Automatic budget estimation and intelligent allocation across different event categories.</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-white/20 hover:bg-white/20 transition-all">
+            <div class="text-yellow-400 text-3xl mb-4">
+                <i class="fas fa-chart-pie"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-3">Visual Dashboard</h3>
+            <p class="text-gray-300">Interactive charts and progress tracking with real-time updates and insights.</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-white/20 hover:bg-white/20 transition-all">
+            <div class="text-pink-400 text-3xl mb-4">
+                <i class="fas fa-comments"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-3">AI Assistant</h3>
+            <p class="text-gray-300">Natural language interaction for questions, adjustments, and real-time planning support.</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-white/20 hover:bg-white/20 transition-all">
+            <div class="text-indigo-400 text-3xl mb-4">
+                <i class="fas fa-sync-alt"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-3">Dynamic Adjustment</h3>
+            <p class="text-gray-300">Automatically adapt plans when members change or requirements shift.</p>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="text-center bg-gradient-to-r from-purple-600/20 to-pink-600/20 rounded-2xl p-12 border border-white/20">
+        <h2 class="text-3xl font-bold text-white mb-4">Ready to Transform Your Event Planning?</h2>
+        <p class="text-gray-300 mb-6">Join hundreds of college clubs already using AI to plan better events.</p>
+        <a href="/create-event" class="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white px-8 py-3 rounded-lg text-lg font-semibold transition-all transform hover:scale-105">
+            <i class="fas fa-arrow-right mr-2"></i>Get Started Now
+        </a>
+    </div>
+</div>
+{% endblock %}
